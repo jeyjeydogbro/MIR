@@ -3520,7 +3520,7 @@ const LAYB5=(m,N,rooms)=>{const put=(x,y)=>{if(x>1&&y>1&&x<N-2&&y<N-2)m.floor[id
   for(const[x,y]of[[43,12],[51,12],[42,26],[52,26],[42,42],[52,42]])if(m.floor[idx(x,y)])addObj(m,'skpil',x,y,()=>SBK3D.skullPillar,45,122,90,170,{n:1}); /* 带小骷髅的石柱：最北两根紧贴教主，其余沿地毯两侧 */
  } /* 黄泉教主殿：大型广场 + 血地毯 + 骷髅石柱，别无他物 */
  for(let f=1;f<=5;f++)sp('cbm'+f,[['cbsol',5],['cbarc',4],['cbcap',3],['cbham',f>=3?3:1]].map(([k,n])=>[k,f===5?n*3:n]),f===5?['chqb']:null);
- for(let f=1;f<=7;f++)sp('cnm'+f,[['cbb',f<=3?4:2],['cbw',4],['cbf',f>=2?3:1],['cbg',4],['cbm',3],['cbp',3],['cbgen',f>=5?3:1]],null);if(f===7){const m=MAPS.cnm7,Cx=72,Cy=48;spawnMob('cbking',m,null,{x:Cx-3,y:Cy+4,w:7,h:4,cx:Cx,cy:Cy+6});spawnMob('cbdark',m,null,{x:Cx-3,y:Cy-8,w:7,h:4,cx:Cx,cy:Cy-6})} /* 牛魔王在封印阵南侧、暗之牛魔王在北侧：不再站进祭坛底座里被遮住 */
+ for(let f=1;f<=7;f++)sp('cnm'+f,[['cbb',f<=3?4:2],['cbw',4],['cbf',f>=2?3:1],['cbg',4],['cbm',3],['cbp',3],['cbgen',f>=5?3:1]],null);{const m=MAPS.cnm7,Cx=72,Cy=48;spawnMob('cbking',m,null,{x:Cx-3,y:Cy+4,w:7,h:4,cx:Cx,cy:Cy+6});spawnMob('cbdark',m,null,{x:Cx-3,y:Cy-8,w:7,h:4,cx:Cx,cy:Cy-6})} /* 牛魔王在封印阵南侧、暗之牛魔王在北侧：不再站进祭坛底座里被遮住 */
  for(let f=1;f<=3;f++)sp('csm'+f,[['cez',7],['cezk',f===3?3:1],['cbox',2]],null)} /* 苍月三大魔洞：骨魔洞五层黄泉教主，牛魔神殿七层（十字大厅封印阵）牛魔王 + 暗之牛魔王，尸魔洞三层密集恶灵尸王 */
 
 /* 封魔区域刷怪 */zoneTest.fmrz=(x,y)=>MAPS.fmr.fmZone(x,y);zoneTest.fmgz=(x,y)=>MAPS.fmg.fmZone(x,y);
